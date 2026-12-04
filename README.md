@@ -29,4 +29,4 @@ In repository Settings > Pages, select Deploy from a branch, `main`, and `/(root
 
 ## Visual showcase
 
-Original SVG project illustrations are stored in `images/projects/<project>/illustration.svg`. They are conceptual graphics, not screenshots. Each project page has a responsive gallery with four explicitly labeled pending slots. Replace each placeholder with an authentic screenshot using a relative image path, descriptive alt text, and a caption. Keep CV and expanded personal information deferred until the later release cycle.
+Original SVG project illustrations are stored in `images/projects/<project>/illustration.svg`. They are conceptual graphics, not screenshots. Each project page has four authentic screenshots with descriptive alt text, captions and full-size image links. PNG screenshots are stored in the repository root; SVG branding remains in the project image directories. Keep CV and expanded personal information deferred until the later release cycle.
