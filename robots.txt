@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thomasmacmullen-dotcom.github.io/sitemap.xml
